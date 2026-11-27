@@ -294,6 +294,35 @@
   }
 
   // ============================================================
+  // RENDER: HOME GALLERY PREVIEW
+  // ============================================================
+  function renderHomeGalleryPreview() {
+    const grid = document.getElementById('home-gallery-grid');
+    if (!grid || grid.hasChildNodes()) return;
+
+    const btn = document.getElementById('home-gallery-btn');
+    if (btn) btn.addEventListener('click', (e) => { e.preventDefault(); navigateTo('gallery'); });
+
+    // Pick first 5 photos
+    const preview = GALLERY_PHOTOS.slice(0, 5);
+    preview.forEach((photo, i) => {
+      const item = document.createElement('div');
+      item.className = 'hg-item';
+      const img = document.createElement('img');
+      img.src = photo.src;
+      img.alt = photo.caption;
+      img.loading = i === 0 ? 'eager' : 'lazy';
+      img.draggable = false;
+      const tag = document.createElement('span');
+      tag.className = 'hg-tag';
+      tag.textContent = photo.tag;
+      item.appendChild(img);
+      item.appendChild(tag);
+      item.addEventListener('click', () => navigateTo('gallery'));
+      grid.appendChild(item);
+    });
+  }
+
   // RENDER: HOME GAMES SECTION
   // ============================================================
   function renderHomeGames() {
@@ -910,7 +939,7 @@
     setTimeout(updateHeaderStyle, 50);
 
     // Page-specific setup
-    if (pageId === 'home') renderHomeGames();
+    if (pageId === 'home') { renderHomeGames(); renderHomeGalleryPreview(); }
     else stopCarousel();
 
     if (pageId === 'press') {

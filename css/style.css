@@ -2242,6 +2242,181 @@ button { font-family: var(--font-heading); }
   color: #fff;
 }
 
+/* Meet the Team */
+.game-team {
+  padding: var(--space-11) var(--gutter-page);
+  background: var(--surface-base);
+}
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 280px);
+  justify-content: center;
+  gap: 16px;
+  margin-top: var(--space-8);
+}
+.team-card {
+  position: relative;
+  border: 1.5px solid var(--border-subtle);
+  border-left: 3px solid var(--accent);
+  border-radius: var(--radius-md);
+  padding: 20px 20px 16px;
+  background: var(--surface-raised);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-height: 160px;
+  text-decoration: none;
+  color: inherit;
+  transition: box-shadow var(--dur-fast) ease, border-color var(--dur-fast) ease, transform var(--dur-fast) ease;
+}
+.team-card--link:hover {
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  border-color: var(--accent);
+  transform: translateY(-2px);
+  cursor: pointer;
+}
+.team-card--link:hover .team-card-arrow { opacity: 1; }
+.team-card-arrow {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  font-size: 14px;
+  color: var(--accent);
+  opacity: 0;
+  transition: opacity var(--dur-fast) ease;
+}
+.team-role {
+  font: 700 10px/1 var(--font-heading);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.team-name {
+  margin: 0;
+  font: 800 18px/1.2 var(--font-headline);
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: var(--text-strong);
+}
+.team-desc {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--text-muted);
+  flex: 1;
+}
+.team-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: 6px;
+  padding: 3px 8px;
+  border-radius: 999px;
+  border: 1.5px solid var(--border-subtle);
+  font: 700 9px/1 var(--font-heading);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  text-decoration: none;
+  width: fit-content;
+  background: var(--surface-sunken);
+}
+.team-badge::before {
+  content: '';
+  display: inline-block;
+  width: 6px; height: 6px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+.team-badge--muted::before { background: var(--text-muted); }
+@media (max-width: 700px) {
+  .team-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 480px) {
+  .team-grid { grid-template-columns: 1fr; }
+}
+
+/* Home Gallery Preview */
+.home-gallery-preview {
+  padding: var(--space-11) var(--gutter-page);
+  background: var(--surface-base);
+}
+.home-gallery-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--space-6);
+  margin-bottom: var(--space-7);
+  flex-wrap: wrap;
+}
+.home-gallery-title {
+  margin: var(--space-2) 0 var(--space-3);
+  font: 800 clamp(28px,4vw,48px)/1 var(--font-headline);
+  letter-spacing: var(--tracking-display);
+  text-transform: uppercase;
+  color: var(--text-strong);
+}
+.home-gallery-lead {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: var(--text-body-sm);
+  max-width: 400px;
+}
+.home-gallery-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 8px;
+  height: 460px;
+}
+.home-gallery-grid .hg-item {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  background: var(--mantis-900);
+}
+.home-gallery-grid .hg-item img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.4s ease;
+  pointer-events: none;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+.home-gallery-grid .hg-item:hover img { transform: scale(1.04); }
+.home-gallery-grid .hg-item .hg-tag {
+  position: absolute;
+  bottom: 10px;
+  left: 12px;
+  font: 700 10px/1 var(--font-heading);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #fff;
+  background: rgba(0,0,0,0.5);
+  padding: 3px 7px;
+  border-radius: 4px;
+}
+.home-gallery-grid .hg-item:first-child {
+  grid-row: 1 / 3;
+}
+@media (max-width: 600px) {
+  .home-gallery-grid {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto;
+  }
+  .home-gallery-grid .hg-item:first-child {
+    grid-row: auto;
+    grid-column: 1 / 3;
+    min-height: 150px;
+  }
+  .home-gallery-grid .hg-item:not(:first-child) { min-height: 90px; }
+  .home-gallery-header { flex-direction: column; align-items: flex-start; }
+}
+
 /* Gallery CTA */
 .gallery-cta {
   padding: var(--space-11) var(--gutter-page);
