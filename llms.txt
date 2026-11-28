@@ -27,7 +27,7 @@ Coding Mantis Games (OPC) Private Limited is an indie game studio based in Thiru
 
 Coding Mantis Games has showcased at the following events:
 
-- **IGDC 2026 (India Game Developer Conference 2026)** — Showcased Wheel You Drive? at the Indie 60 zone. The game was an Official Selection and a nominee for Upcoming Game of the Year. 14 photos from the event are available in the gallery at https://codingmantisgames.com/#gallery.
+- **IGDC 2026 (India Game Developer Conference 2026)** — Showcased Wheel You Drive? at the Indie 60 zone. The game was an Official Selection and a nominee for Upcoming Game of the Year. 14 photos from the event are available in the gallery at https://codingmantisgames.com/gallery/.
 
 ## Contact
 
@@ -38,6 +38,12 @@ Coding Mantis Games has showcased at the following events:
 ## Links
 
 - [Website](https://codingmantisgames.com)
+- [Wheel You Drive? game page](https://codingmantisgames.com/wheel-you-drive/)
+- [Press Kit](https://codingmantisgames.com/press-kit/)
+- [Wheel You Drive? Press Kit](https://codingmantisgames.com/press-kit/wheel-you-drive/)
+- [Gallery](https://codingmantisgames.com/gallery/)
+- [Careers](https://codingmantisgames.com/careers/)
+- [Contact](https://codingmantisgames.com/contact/)
 - [Steam Developer Page](https://store.steampowered.com/developer/cmg)
 - [itch.io](https://codingmantisgames.itch.io/)
 - [YouTube](https://www.youtube.com/@CodingMantisGames)

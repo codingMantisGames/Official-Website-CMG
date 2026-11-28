@@ -13,53 +13,58 @@
       id: 'wheel-you-drive',
       name: 'Wheel You Drive?',
       description: 'Grab a friend and take control of the same RC car in this chaotic 2-player co-op game! Each player controls a different part of the car.',
-      image: 'assets/games/WheelYouDrive_hero.png',
-      menuImage: 'assets/games/WheelYouDrive_menu-card.png',
-      href: '#game',
+      image: '/assets/games/WheelYouDrive_hero-web.jpg',
+      menuImage: '/assets/games/WheelYouDrive_menu-card-web.jpg',
+      href: '/wheel-you-drive/',
       links: [
-        { label: 'Game Page', url: '#game' },
-        { label: 'Wishlist', url: 'https://store.steampowered.com/developer/cmg' }
+        { label: 'Game Page', url: '/wheel-you-drive/' },
+        { label: 'Wishlist', url: 'https://store.steampowered.com/app/5245830/Wheel_You_Drive/' }
       ]
     }
   ];
 
   const SOCIALS = [
-    { label: 'Facebook',  icon: 'assets/icons/facebook.png',  href: 'https://www.facebook.com/CodingMantisGames' },
-    { label: 'X (Twitter)', icon: 'assets/icons/x.png',      href: 'https://twitter.com/CodingMantis' },
-    { label: 'Instagram', icon: 'assets/icons/instagram.png', href: 'https://www.instagram.com/codingmantisgames/' },
-    { label: 'YouTube',   icon: 'assets/icons/youtube.png',   href: 'https://www.youtube.com/@CodingMantisGames' },
-    { label: 'Discord',   icon: 'assets/icons/discord.png',   href: 'https://discord.gg/CodingMantisGames' },
-    { label: 'Steam',     icon: 'assets/icons/steam.png',     href: 'https://store.steampowered.com/developer/cmg' },
-    { label: 'LinkedIn',  icon: 'assets/icons/linkedin.png',  href: 'https://www.linkedin.com/company/coding-mantis-games' },
-    { label: 'itch.io',   icon: 'assets/icons/itchio.png',    href: 'https://codingmantisgames.itch.io/' }
+    { label: 'Facebook',  icon: '/assets/icons/facebook.png',  href: 'https://www.facebook.com/CodingMantisGames' },
+    { label: 'X (Twitter)', icon: '/assets/icons/x.png',      href: 'https://twitter.com/CodingMantis' },
+    { label: 'Instagram', icon: '/assets/icons/instagram.png', href: 'https://www.instagram.com/codingmantisgames/' },
+    { label: 'YouTube',   icon: '/assets/icons/youtube.png',   href: 'https://www.youtube.com/@CodingMantisGames' },
+    { label: 'Discord',   icon: '/assets/icons/discord.png',   href: 'https://discord.gg/CodingMantisGames' },
+    { label: 'Steam',     icon: '/assets/icons/steam.png',     href: 'https://store.steampowered.com/developer/cmg' },
+    { label: 'LinkedIn',  icon: '/assets/icons/linkedin.png',  href: 'https://www.linkedin.com/company/coding-mantis-games' },
+    { label: 'itch.io',   icon: '/assets/icons/itchio.png',    href: 'https://codingmantisgames.itch.io/' }
   ];
 
   const FOOTER_LINKS = [
-    { label: 'Home',          href: '#home' },
-    { label: 'Games',         href: '#game' },
-    { label: 'Press Kit',     href: '#press' },
-    { label: 'Careers',       href: '#careers' },
-    { label: 'Contact',       href: '#contact' },
-    { label: 'Privacy Policy', href: '#privacy' }
+    { label: 'Home',          href: '/' },
+    { label: 'Games',         href: '/wheel-you-drive/' },
+    { label: 'Press Kit',     href: '/press-kit/' },
+    { label: 'Careers',       href: '/careers/' },
+    { label: 'Contact',       href: '/contact/' },
+    { label: 'Privacy Policy', href: '/privacy-policy/' }
+  ];
+
+  const STUDIO_LINKS = [
+    { label: 'Contact',  href: '/contact/' },
+    { label: 'Careers',  href: '/careers/' },
+    { label: 'Gallery',  href: '/gallery/' }
+  ];
+
+  const RESOURCE_LINKS = [
+    { label: 'Press Kit',       href: '/press-kit/' },
+    { label: 'Privacy Policy',  href: '/privacy-policy/' }
   ];
 
   const MENU_COLUMNS = [
-    {
-      title: 'Studio',
-      links: [
-        { label: 'Contact',  href: '#contact' },
-        { label: 'Careers',  href: '#careers' },
-        { label: 'Gallery',  href: '#gallery' }
-      ]
-    },
-    {
-      title: 'Resources',
-      links: [
-        { label: 'Press Kit',       href: '#press' },
-        { label: 'Privacy Policy',  href: '#privacy' }
-      ]
-    }
+    { title: 'Studio',    links: STUDIO_LINKS },
+    { title: 'Resources', links: RESOURCE_LINKS }
   ];
+
+  // Old one-page links (codingmantisgames.com/#press etc.) → new page addresses
+  const OLD_HASH_ROUTES = {
+    home: '/', game: '/wheel-you-drive/', press: '/press-kit/',
+    gamekit: '/press-kit/wheel-you-drive/', careers: '/careers/',
+    contact: '/contact/', privacy: '/privacy-policy/', gallery: '/gallery/'
+  };
 
   const SUBJECT_OPTIONS = [
     'Game enquiry',
@@ -77,12 +82,12 @@
   ];
 
   const LOGOS = [
-    { label: 'Horiz Black', name: 'Horizontal black logo',   src: 'assets/company-logo/Logo_Horizontal_Black.svg', dark: false },
-    { label: 'Horiz White', name: 'Horizontal white logo',   src: 'assets/company-logo/Logo_Horizontal_White.svg', dark: true  },
-    { label: 'Vert Black',  name: 'Vertical black logo',     src: 'assets/company-logo/Logo_Vertical_Black.svg',   dark: false },
-    { label: 'Vert White',  name: 'Vertical white logo',     src: 'assets/company-logo/Logo_Vertical_White.svg',   dark: true  },
-    { label: 'Symbol Black', name: 'Symbol black logo',      src: 'assets/company-logo/Logo_Symbol_Black.svg',     dark: false },
-    { label: 'Symbol White', name: 'Symbol white logo',      src: 'assets/company-logo/Logo_Symbol_White.svg',     dark: true  }
+    { label: 'Horiz Black', name: 'Horizontal black logo',   src: '/assets/company-logo/Logo_Horizontal_Black.svg', dark: false },
+    { label: 'Horiz White', name: 'Horizontal white logo',   src: '/assets/company-logo/Logo_Horizontal_White.svg', dark: true  },
+    { label: 'Vert Black',  name: 'Vertical black logo',     src: '/assets/company-logo/Logo_Vertical_Black.svg',   dark: false },
+    { label: 'Vert White',  name: 'Vertical white logo',     src: '/assets/company-logo/Logo_Vertical_White.svg',   dark: true  },
+    { label: 'Symbol Black', name: 'Symbol black logo',      src: '/assets/company-logo/Logo_Symbol_Black.svg',     dark: false },
+    { label: 'Symbol White', name: 'Symbol white logo',      src: '/assets/company-logo/Logo_Symbol_White.svg',     dark: true  }
   ];
 
   const STUDIO_FACTS = [
@@ -101,37 +106,37 @@
   ];
 
   const SCREENSHOTS = [
-    { src: 'assets/games/Screenshots/WheelYouDrive_screenshot-1.jpg', alt: 'Screenshot 1' },
-    { src: 'assets/games/Screenshots/WheelYouDrive_screenshot-2.jpg', alt: 'Screenshot 2' },
-    { src: 'assets/games/Screenshots/WheelYouDrive_screenshot-3.jpg', alt: 'Screenshot 3' },
-    { src: 'assets/games/Screenshots/WheelYouDrive_screenshot-5.jpg', alt: 'Screenshot 4' },
-    { src: 'assets/games/Screenshots/WheelYouDrive_screenshot-6.jpg', alt: 'Screenshot 5' },
-    { src: 'assets/games/Screenshots/WheelYouDrive_screenshot-7.jpg', alt: 'Screenshot 6' }
+    { src: '/assets/games/Screenshots/WheelYouDrive_screenshot-1.jpg', alt: 'Wheel You Drive? gameplay screenshot 1' },
+    { src: '/assets/games/Screenshots/WheelYouDrive_screenshot-2.jpg', alt: 'Wheel You Drive? gameplay screenshot 2' },
+    { src: '/assets/games/Screenshots/WheelYouDrive_screenshot-3.jpg', alt: 'Wheel You Drive? gameplay screenshot 3' },
+    { src: '/assets/games/Screenshots/WheelYouDrive_screenshot-5.jpg', alt: 'Wheel You Drive? gameplay screenshot 4' },
+    { src: '/assets/games/Screenshots/WheelYouDrive_screenshot-6.jpg', alt: 'Wheel You Drive? gameplay screenshot 5' },
+    { src: '/assets/games/Screenshots/WheelYouDrive_screenshot-7.jpg', alt: 'Wheel You Drive? gameplay screenshot 6' }
   ];
 
   const GALLERY_PHOTOS = [
-    { src: 'assets/gallery/IGDC 2026/G1793418879_826973090.jpg', tag: 'IGDC 2026', caption: 'IGDC 2026' },
-    { src: 'assets/gallery/IGDC 2026/G1793419235_449910845.jpg', tag: 'IGDC 2026', caption: 'IGDC 2026' },
-    { src: 'assets/gallery/IGDC 2026/G1793419239_421588980.jpg', tag: 'IGDC 2026', caption: 'IGDC 2026' },
-    { src: 'assets/gallery/IGDC 2026/G1794809129_231706365.jpg', tag: 'IGDC 2026', caption: 'IGDC 2026' },
-    { src: 'assets/gallery/IGDC 2026/G1794810421_629780741.jpg', tag: 'IGDC 2026', caption: 'IGDC 2026' },
-    { src: 'assets/gallery/IGDC 2026/G1794811464_517075099.jpg', tag: 'IGDC 2026', caption: 'IGDC 2026' },
-    { src: 'assets/gallery/IGDC 2026/photo (1).jpg',             tag: 'IGDC 2026', caption: 'IGDC 2026' },
-    { src: 'assets/gallery/IGDC 2026/photo (4).jpg',             tag: 'IGDC 2026', caption: 'IGDC 2026' },
-    { src: 'assets/gallery/IGDC 2026/photo(4).jpg',              tag: 'IGDC 2026', caption: 'IGDC 2026' },
-    { src: 'assets/gallery/IGDC 2026/photo(7).jpg',              tag: 'IGDC 2026', caption: 'IGDC 2026' },
-    { src: 'assets/gallery/IGDC 2026/photo(8).jpg',              tag: 'IGDC 2026', caption: 'IGDC 2026' },
-    { src: 'assets/gallery/IGDC 2026/photo(9).jpg',              tag: 'IGDC 2026', caption: 'IGDC 2026' },
-    { src: 'assets/gallery/IGDC 2026/Photo_1.png',               tag: 'IGDC 2026', caption: 'IGDC 2026' },
-    { src: 'assets/gallery/IGDC 2026/Photo_2.png',               tag: 'IGDC 2026', caption: 'IGDC 2026' },
+    { src: '/assets/gallery/IGDC 2026/G1793418879_826973090.jpg', tag: 'IGDC 2026', caption: 'IGDC 2026' },
+    { src: '/assets/gallery/IGDC 2026/G1793419235_449910845.jpg', tag: 'IGDC 2026', caption: 'IGDC 2026' },
+    { src: '/assets/gallery/IGDC 2026/G1793419239_421588980.jpg', tag: 'IGDC 2026', caption: 'IGDC 2026' },
+    { src: '/assets/gallery/IGDC 2026/G1794809129_231706365.jpg', tag: 'IGDC 2026', caption: 'IGDC 2026' },
+    { src: '/assets/gallery/IGDC 2026/G1794810421_629780741.jpg', tag: 'IGDC 2026', caption: 'IGDC 2026' },
+    { src: '/assets/gallery/IGDC 2026/G1794811464_517075099.jpg', tag: 'IGDC 2026', caption: 'IGDC 2026' },
+    { src: '/assets/gallery/IGDC 2026/photo (1).jpg',             tag: 'IGDC 2026', caption: 'IGDC 2026' },
+    { src: '/assets/gallery/IGDC 2026/photo (4).jpg',             tag: 'IGDC 2026', caption: 'IGDC 2026' },
+    { src: '/assets/gallery/IGDC 2026/photo(4).jpg',              tag: 'IGDC 2026', caption: 'IGDC 2026' },
+    { src: '/assets/gallery/IGDC 2026/photo(7).jpg',              tag: 'IGDC 2026', caption: 'IGDC 2026' },
+    { src: '/assets/gallery/IGDC 2026/photo(8).jpg',              tag: 'IGDC 2026', caption: 'IGDC 2026' },
+    { src: '/assets/gallery/IGDC 2026/photo(9).jpg',              tag: 'IGDC 2026', caption: 'IGDC 2026' },
+    { src: '/assets/gallery/IGDC 2026/Photo_1.png',               tag: 'IGDC 2026', caption: 'IGDC 2026' },
+    { src: '/assets/gallery/IGDC 2026/Photo_2.png',               tag: 'IGDC 2026', caption: 'IGDC 2026' },
   ];
 
   const ASSET_SETS = {
     videos:      [],
     screenshots: SCREENSHOTS.map((s, i) => ({ ...s, label: `Screenshot 0${i+1}`, fit: 'cover' })),
-    keyart:      [{ src: 'assets/games/WheelYouDrive_hero.png',        alt: 'Key art',       label: 'Key Art',     fit: 'cover' }],
-    logos:       [{ src: 'assets/games/wheel-you-drive.png',           alt: 'Game logo',     label: 'Game Logo',   fit: 'contain' }],
-    icons:       [{ src: 'assets/games/WheelYouDrive_icon.png.png',    alt: 'Game icon',     label: 'Game Icon',   fit: 'contain' }]
+    keyart:      [{ src: '/assets/games/WheelYouDrive_hero.png',        alt: 'Key art',       label: 'Key Art',     fit: 'cover' }],
+    logos:       [{ src: '/assets/games/wheel-you-drive.png',           alt: 'Game logo',     label: 'Game Logo',   fit: 'contain' }],
+    icons:       [{ src: '/assets/games/WheelYouDrive_icon.png',    alt: 'Game icon',     label: 'Game Icon',   fit: 'contain' }]
   };
 
   const ABOUT_BLOCKS = [
@@ -159,10 +164,10 @@
 
   const PRIVACY_SECTIONS = [
     { title: 'Who We Are', body: 'Coding Mantis Games (OPC) Private Limited operates this website. This policy explains how we handle personal data collected through the website and links to third-party services.' },
-    { title: 'Information You Choose to Provide', body: 'If you contact us by email or through a form once that form is connected to a submission service, we may receive the information you provide, such as your name, email address, phone number, message, and any other details you include.' },
-    { title: 'Current Form Status', body: 'At the date shown above, the contact, press, and careers forms on this website are not connected to a server-side submission service. Information entered into those forms is not sent to Coding Mantis Games through the website.' },
+    { title: 'Information You Choose to Provide', body: 'If you contact us by email or through one of the forms on this website, we receive the information you provide, such as your name, email address, phone number, message, résumé or portfolio links, and any other details you include.' },
+    { title: 'How Our Forms Work', body: 'The contact, press, and careers forms on this website are submitted through Formspree, a third-party form service that receives the information you enter and forwards it to us by email. Formspree processes this information on our behalf under its own privacy policy.' },
     { title: 'How We Use Information', body: 'When we receive personal information from you, we use it to respond to your enquiry, assess an application, discuss a collaboration, provide requested support, maintain our records, and comply with legal obligations. We do not sell personal information.' },
-    { title: 'Cookies, Analytics, and Embedded Content', body: 'This website does not currently use its own analytics or advertising cookies. Some pages include YouTube videos using YouTube\'s privacy-enhanced embed domain.' },
+    { title: 'Cookies, Analytics, and Embedded Content', body: 'This website does not use its own analytics or advertising cookies. Some pages load content from third parties, which may receive your IP address and may set their own cookies: fonts from Google Fonts, trailer videos from YouTube (using its privacy-enhanced embed, only after you press play), and a Steam store widget from Valve on the game press kit page. Links to services such as Steam, Calendly, and our social media pages take you to websites governed by their own privacy policies.' },
     { title: 'Sharing and Service Providers', body: 'We may share personal information only with service providers that help us operate the website or respond to enquiries, when required by law, or when necessary to protect the rights, property, or safety of Coding Mantis Games.' },
     { title: 'Retention and Security', body: 'We keep personal information only for as long as it is reasonably needed for the purpose it was collected, including responding to your request or meeting legal requirements.' },
     { title: 'Your Choices and Rights', body: 'You can ask us to access, correct, update, or delete personal information you have provided, or withdraw consent where processing is based on consent. To make a request, email us using the contact details below.' },
@@ -173,7 +178,7 @@
   // ============================================================
   // STATE
   // ============================================================
-  let currentPage = 'home';
+  const currentPage = document.body.dataset.page || 'home';
   let activeGame = 0;
   let openMenu = null; // 'games' | 'menu' | null
   let activeLogo = 0;
@@ -227,9 +232,7 @@
     if (footerNavEl) {
       footerNavEl.innerHTML = '';
       FOOTER_LINKS.forEach(l => {
-        const a = el('a', { href: l.href, textContent: l.label });
-        a.addEventListener('click', (e) => { e.preventDefault(); navigateTo(l.href.replace('#', '')); });
-        footerNavEl.appendChild(a);
+        footerNavEl.appendChild(el('a', { href: l.href, textContent: l.label }));
       });
     }
 
@@ -247,7 +250,6 @@
 
     GAMES.forEach(g => {
       const card = el('a', { href: g.href, className: 'game-card' });
-      card.addEventListener('click', (e) => { e.preventDefault(); closeAllMenus(); navigateTo(g.href.replace('#', '')); });
 
       const artImg = el('img', { src: g.menuImage || g.image, alt: g.name, className: 'card-art' });
       const scrim = el('div', { className: 'card-scrim' });
@@ -282,9 +284,7 @@
       const heading = el('h3', { textContent: col.title });
       colEl.appendChild(heading);
       col.links.forEach(l => {
-        const a = el('a', { href: l.href, textContent: l.label });
-        a.addEventListener('click', (e) => { e.preventDefault(); closeAllMenus(); navigateTo(l.href.replace('#', '')); });
-        colEl.appendChild(a);
+        colEl.appendChild(el('a', { href: l.href, textContent: l.label }));
       });
       cols.appendChild(colEl);
     });
@@ -300,9 +300,6 @@
     const grid = document.getElementById('home-gallery-grid');
     if (!grid || grid.hasChildNodes()) return;
 
-    const btn = document.getElementById('home-gallery-btn');
-    if (btn) btn.addEventListener('click', (e) => { e.preventDefault(); navigateTo('gallery'); });
-
     // Pick first 5 photos
     const preview = GALLERY_PHOTOS.slice(0, 5);
     preview.forEach((photo, i) => {
@@ -310,7 +307,7 @@
       item.className = 'hg-item';
       const img = document.createElement('img');
       img.src = photo.src;
-      img.alt = photo.caption;
+      img.alt = `Coding Mantis Games at ${photo.caption}, photo ${i + 1}`;
       img.loading = i === 0 ? 'eager' : 'lazy';
       img.draggable = false;
       const tag = document.createElement('span');
@@ -318,7 +315,7 @@
       tag.textContent = photo.tag;
       item.appendChild(img);
       item.appendChild(tag);
-      item.addEventListener('click', () => navigateTo('gallery'));
+      item.addEventListener('click', () => { window.location.href = '/gallery/'; });
       grid.appendChild(item);
     });
   }
@@ -348,9 +345,7 @@
       btnsEl.innerHTML = '';
       game.links.forEach(l => {
         const a = el('a', { href: l.url, className: 'btn btn-paper', textContent: l.label });
-        if (l.url.startsWith('#')) {
-          a.addEventListener('click', (e) => { e.preventDefault(); navigateTo(l.url.replace('#', '')); });
-        } else {
+        if (!l.url.startsWith('/')) {
           a.setAttribute('target', '_blank');
           a.setAttribute('rel', 'noopener noreferrer');
         }
@@ -371,6 +366,34 @@
   function stopCarousel() { clearInterval(carouselTimer); }
 
   // ============================================================
+  // FORM VALIDATION (shared by all forms)
+  // ============================================================
+  function validateForm(form, errorEl) {
+    // Accept links typed without https:// (e.g. "www.site.com")
+    form.querySelectorAll('input[type="url"]').forEach(f => {
+      const v = f.value.trim();
+      if (v && !/^[a-z][a-z0-9+.-]*:\/\//i.test(v)) f.value = 'https://' + v;
+    });
+
+    let message = '';
+    const fields = Array.from(form.querySelectorAll('input, select, textarea'));
+    if (fields.some(f => f.required && !f.value.trim())) {
+      message = 'Please fill in all required fields.';
+    } else if (fields.some(f => f.type === 'email' && f.value.trim() && !f.checkValidity())) {
+      message = 'Please enter a valid email address.';
+    } else if (fields.some(f => f.type === 'url' && f.value.trim() && !f.checkValidity())) {
+      message = 'Please enter a valid link (for example https://drive.google.com/...).';
+    }
+
+    if (errorEl) {
+      const p = errorEl.querySelector('p');
+      if (p && message) p.textContent = message;
+      errorEl.classList.toggle('visible', !!message);
+    }
+    return !message;
+  }
+
+  // ============================================================
   // RENDER: CONTACT FORM
   // ============================================================
   function renderContactForm(formId, subjects, successId) {
@@ -387,14 +410,7 @@
       const errorId = successId.replace('success', 'error');
       form.addEventListener('submit', async (e) => {
         e.preventDefault();
-        const errorEl = document.getElementById(errorId);
-        const required = form.querySelectorAll('[required]');
-        const invalid = Array.from(required).some(f => !f.value.trim());
-        if (invalid) {
-          if (errorEl) errorEl.classList.add('visible');
-          return;
-        }
-        if (errorEl) errorEl.classList.remove('visible');
+        if (!validateForm(form, document.getElementById(errorId))) return;
         const data = new FormData(form);
         const submitBtn = form.querySelector('[type="submit"]');
         if (submitBtn) { submitBtn.disabled = true; submitBtn.textContent = 'Sending…'; }
@@ -541,7 +557,7 @@
       const frame = el('div', { className: 'video-frame' });
       frame.style.maxWidth = '100%';
       const placeholder = el('div', { className: 'video-placeholder' });
-      const posterImg = el('img', { src: 'assets/games/WheelYouDrive_hero.png', alt: '' });
+      const posterImg = el('img', { src: '/assets/games/WheelYouDrive_hero-web.jpg', alt: '' });
       const playBtn = el('div', { className: 'video-play-btn', innerHTML: '▶' });
       placeholder.append(posterImg, playBtn);
       placeholder.addEventListener('click', () => {
@@ -678,8 +694,11 @@
     updateHeaderStyle();
   }
 
+  let menuOpenScrollY = 0;
+
   function toggleMenu(which) {
     openMenu = openMenu === which ? null : which;
+    menuOpenScrollY = window.scrollY;
     updateMenuState();
     updateHeaderStyle();
   }
@@ -740,18 +759,11 @@
       },
       {
         heading: 'Studio',
-        links: [
-          { label: 'Contact',  href: '#contact' },
-          { label: 'Careers',  href: '#careers' },
-          { label: 'Gallery',  href: '#gallery' }
-        ]
+        links: STUDIO_LINKS
       },
       {
         heading: 'Resources',
-        links: [
-          { label: 'Press Kit',      href: '#press' },
-          { label: 'Privacy Policy', href: '#privacy' }
-        ]
+        links: RESOURCE_LINKS
       }
     ];
 
@@ -759,13 +771,7 @@
       const heading = el('p', { className: 'mobile-nav-heading', textContent: section.heading });
       nav.appendChild(heading);
       section.links.forEach(l => {
-        const a = el('a', { href: l.href, className: 'mobile-nav-link', textContent: l.label });
-        a.addEventListener('click', (e) => {
-          e.preventDefault();
-          closeMobileMenu();
-          navigateTo(l.href.replace('#', ''));
-        });
-        nav.appendChild(a);
+        nav.appendChild(el('a', { href: l.href, className: 'mobile-nav-link', textContent: l.label }));
       });
     });
 
@@ -823,7 +829,7 @@
     grid.innerHTML = '';
     GALLERY_PHOTOS.forEach((photo, i) => {
       const item = el('div', { className: 'gallery-item', 'data-tag': photo.tag });
-      const img = el('img', { src: photo.src, alt: photo.caption, loading: 'lazy', draggable: 'false' });
+      const img = el('img', { src: photo.src, alt: `Coding Mantis Games at ${photo.caption}, photo ${i + 1}`, loading: 'lazy', draggable: 'false' });
       const info = el('div', { className: 'gallery-item-info' });
       info.innerHTML = `<span class="gallery-item-tag">${photo.tag}</span><span class="gallery-item-caption">${photo.caption}</span>`;
       item.appendChild(img);
@@ -836,11 +842,6 @@
 
     galleryLightboxPhotos = GALLERY_PHOTOS.slice();
     setupGalleryLightbox();
-
-    const ctaBtn = document.querySelector('.gallery-cta-btn');
-    if (ctaBtn) {
-      ctaBtn.addEventListener('click', (e) => { e.preventDefault(); navigateTo('contact'); });
-    }
   }
 
   function setGalleryFilter(tag) {
@@ -912,69 +913,39 @@
   }
 
   // ============================================================
-  // PAGE ROUTING
+  // PAGE SETUP (each page is its own HTML file; <body data-page="...">)
   // ============================================================
-  const PAGES = ['home', 'game', 'press', 'gamekit', 'careers', 'contact', 'privacy', 'gallery', '404'];
-  // Section anchors that live inside pages — not page routes, so don't 404 on them
-  const SECTION_ANCHORS = new Set(['games', 'about', 'apply', 'press-contact', 'presskit-games', 'creator-form-link']);
+  function setupCurrentPage() {
+    if (currentPage === 'home') { renderHomeGames(); renderHomeGalleryPreview(); }
 
-  function navigateTo(pageId) {
-    if (!PAGES.includes(pageId)) pageId = '404';
-    currentPage = pageId;
-
-    // Hide all pages
-    $$('.page').forEach(p => p.classList.remove('visible'));
-
-    // Show active page
-    const active = $(`#page-${pageId}`);
-    if (active) active.classList.add('visible');
-
-    // Update hash
-    history.pushState(null, '', `#${pageId}`);
-
-    // Scroll to top
-    window.scrollTo({ top: 0, behavior: 'instant' });
-
-    // Update header
-    setTimeout(updateHeaderStyle, 50);
-
-    // Page-specific setup
-    if (pageId === 'home') { renderHomeGames(); renderHomeGalleryPreview(); }
-    else stopCarousel();
-
-    if (pageId === 'press') {
+    if (currentPage === 'press') {
       renderLogoSelector();
       renderStudioFacts('studio-facts-list');
     }
 
-    if (pageId === 'gamekit') {
+    if (currentPage === 'gamekit') {
       renderAboutGame();
       renderAssetTabs();
       renderGameFacts('game-facts-list');
     }
 
-    if (pageId === 'contact') {
+    if (currentPage === 'contact') {
       const contactSocials = $('#contact-socials');
-      if (contactSocials && !contactSocials.hasChildNodes()) {
-        renderSocialLinks(contactSocials, true);
-      }
+      if (contactSocials) renderSocialLinks(contactSocials, true);
     }
 
-    if (pageId === 'gallery') {
-      renderGallery();
-    }
-
-    // Trigger scroll reveals on new page
-    observeReveals();
+    if (currentPage === 'gallery') renderGallery();
   }
 
-  function handleHashChange() {
-    const hash = window.location.hash.replace('#', '') || 'home';
-    if (PAGES.includes(hash)) {
-      navigateTo(hash);
-    } else if (hash && !SECTION_ANCHORS.has(hash)) {
-      navigateTo('404');
+  // Send visitors with old links (e.g. /#press) to the new page address
+  function redirectOldHashLink() {
+    const hash = window.location.hash.replace('#', '');
+    const target = OLD_HASH_ROUTES[hash];
+    if (currentPage === 'home' && target && target !== '/') {
+      window.location.replace(target);
+      return true;
     }
+    return false;
   }
 
   // ============================================================
@@ -1017,14 +988,7 @@
     if (careersForm) {
       careersForm.addEventListener('submit', async (e) => {
         e.preventDefault();
-        const errorEl = $('#careers-error');
-        const required = careersForm.querySelectorAll('[required]');
-        const invalid = Array.from(required).some(f => !f.value.trim());
-        if (invalid) {
-          if (errorEl) errorEl.classList.add('visible');
-          return;
-        }
-        if (errorEl) errorEl.classList.remove('visible');
+        if (!validateForm(careersForm, $('#careers-error'))) return;
         const data = new FormData(careersForm);
         const submitBtn = careersForm.querySelector('[type="submit"]');
         if (submitBtn) { submitBtn.disabled = true; submitBtn.textContent = 'Sending…'; }
@@ -1063,12 +1027,7 @@
     });
     // Add contact section
     const contactSec = el('section', { className: 'policy-section' });
-    contactSec.innerHTML = `<h2>Contact Us</h2><p>For privacy questions or requests, email <a href="mailto:studio@codingmantisgames.com" style="color:var(--text-strong);font-weight:700;text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;text-underline-offset:3px;">studio@codingmantisgames.com</a> or use our <a href="#contact" style="color:var(--text-strong);font-weight:700;text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;text-underline-offset:3px;">contact page</a>.</p>`;
-    $$('a', contactSec).forEach(a => {
-      if (a.href.includes('#contact')) {
-        a.addEventListener('click', (e) => { e.preventDefault(); navigateTo('contact'); });
-      }
-    });
+    contactSec.innerHTML = `<h2>Contact Us</h2><p>For privacy questions or requests, email <a href="mailto:studio@codingmantisgames.com" style="color:var(--text-strong);font-weight:700;text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;text-underline-offset:3px;">studio@codingmantisgames.com</a> or use our <a href="/contact/" style="color:var(--text-strong);font-weight:700;text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;text-underline-offset:3px;">contact page</a>.</p>`;
     article.appendChild(contactSec);
   }
 
@@ -1091,6 +1050,11 @@
       }
     });
 
+    // Close menus once the page is scrolled a little
+    window.addEventListener('scroll', () => {
+      if (openMenu && Math.abs(window.scrollY - menuOpenScrollY) > 40) closeAllMenus();
+    }, { passive: true });
+
     // Escape key to close menus / lightbox / mobile menu
     document.addEventListener('keydown', (e) => {
       if (e.key === 'Escape') {
@@ -1110,9 +1074,6 @@
     // Mobile menu close
     const mobileClose = $('#mobile-close');
     if (mobileClose) mobileClose.addEventListener('click', closeMobileMenu);
-
-    // Hash change
-    window.addEventListener('popstate', handleHashChange);
 
     // Home: pause carousel on hover
     const homeGames = $('.home-games');
@@ -1162,24 +1123,15 @@
         trailerPlaceholder.style.display = 'none';
       });
     }
-
-    // Internal links
-    document.addEventListener('click', (e) => {
-      const a = e.target.closest('a[href^="#"]');
-      if (a) {
-        const hash = a.getAttribute('href').replace('#', '');
-        if (PAGES.includes(hash)) {
-          e.preventDefault();
-          navigateTo(hash);
-        }
-      }
-    });
   }
 
   // ============================================================
   // INIT
   // ============================================================
   function init() {
+    if (redirectOldHashLink()) return;
+    window.addEventListener('hashchange', redirectOldHashLink);
+
     // Set up social links in footer
     renderFooter();
 
@@ -1202,18 +1154,13 @@
     // Bind all events
     bindEvents();
 
-    // Navigate to initial page
-    const hash = window.location.hash.replace('#', '');
-    if (!hash || PAGES.includes(hash)) {
-      navigateTo(hash || 'home');
-    } else if (!SECTION_ANCHORS.has(hash)) {
-      navigateTo('404');
-    } else {
-      navigateTo('home');
-    }
+    // Page-specific content
+    setupCurrentPage();
+    updateMenuState();
+    updateHeaderStyle();
 
-    // Initial reveals
-    setTimeout(observeReveals, 200);
+    // Scroll reveals
+    observeReveals();
   }
 
   // Run on DOM ready

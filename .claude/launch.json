@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "site",
+      "runtimeExecutable": "powershell",
+      "runtimeArgs": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "C:\\Users\\codin\\AppData\\Local\\Temp\\claude\\bc7893ec1528a4d0\\965f7d1e-e7c1-4c9a-8dff-83c19a889a94\\scratchpad\\serve.ps1", "-Root", "C:\\Main\\Official-Website-CMG", "-Port", "8765"],
+      "port": 8765
+    }
+  ]
+}

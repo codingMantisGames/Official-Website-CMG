@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Primary SEO -->
+  <title>Page Not Found | Coding Mantis Games</title>
+  <meta name="description" content="This page could not be found. Head back to the Coding Mantis Games home page.">
+  <meta name="robots" content="noindex, follow">
+  <meta name="author" content="Coding Mantis Games">
+  <meta name="theme-color" content="#2a2a2a">
+
+  <!-- Icons -->
+  <link rel="icon" href="/assets/company-logo/Logo_Symbol_Black.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body data-page="404">
+
+<!-- ============================================================
+     MOBILE MENU (off-canvas)
+     ============================================================ -->
+<nav id="mobile-menu" class="mobile-menu" aria-label="Mobile navigation">
+  <button id="mobile-close" class="nav-btn" style="margin-bottom: var(--space-5);" aria-label="Close menu">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+      <path d="M5 5l14 14M19 5L5 19"/>
+    </svg>
+  </button>
+  <div id="mobile-nav"></div>
+  <div class="mobile-social" style="margin-top: var(--space-7);">
+    <p style="margin:0 0 12px; font: 800 var(--text-body-sm)/1 var(--font-heading); color: var(--mantis-paper);">Follow us on</p>
+    <nav class="social-links" id="mobile-socials" aria-label="Social media"></nav>
+  </div>
+</nav>
+
+<!-- ============================================================
+     PAGE FRAME
+     ============================================================ -->
+<div class="page-frame">
+
+  <!-- ============================================================
+       HEADER
+       ============================================================ -->
+  <header class="site-header transparent" role="banner">
+    <a href="/" class="header-logo" aria-label="Coding Mantis Games home" id="logo-link">
+      <img src="/assets/company-logo/Logo_Horizontal_Black.svg" alt="Coding Mantis Games" class="logo-ink">
+      <img src="/assets/company-logo/Logo_Horizontal_White.svg" alt="" aria-hidden="true" class="logo-paper">
+    </a>
+
+    <nav class="header-nav-primary" aria-label="Primary navigation">
+      <button id="btn-games-menu" class="nav-btn" type="button" aria-expanded="false" aria-haspopup="true">
+        Games <span class="nav-caret" aria-hidden="true"></span>
+      </button>
+    </nav>
+
+    <nav class="header-nav-secondary" aria-label="Secondary navigation">
+      <button id="btn-site-menu" class="nav-btn" type="button" aria-expanded="false" aria-haspopup="true">
+        Menu <span class="nav-caret" aria-hidden="true"></span>
+      </button>
+      <a href="/contact/" class="nav-link">Contact</a>
+    </nav>
+
+    <!-- Mobile hamburger -->
+    <button id="hamburger" class="hamburger" type="button" aria-label="Open menu" style="color: inherit;">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- GAMES MEGA MENU -->
+  <div id="mega-menu-games" class="mega-menu mega-menu-games" aria-label="Games menu">
+    <div class="inner">
+      <div id="games-menu-grid" style="display: contents;"></div>
+    </div>
+  </div>
+
+  <!-- SITE MEGA MENU -->
+  <div id="mega-menu-site" class="mega-menu mega-menu-site" aria-label="Site menu" data-accent="friends">
+    <div class="inner">
+      <div class="menu-divider" aria-hidden="true"></div>
+      <div class="menu-columns" id="menu-cols"></div>
+      <div class="menu-socials">
+        <nav class="social-links" id="menu-socials" aria-label="Social media"></nav>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ 404 PAGE ============ -->
+  <div id="page-404" class="page visible">
+    <main data-accent="friends" class="page-404">
+      <section aria-labelledby="not-found-title" class="page-404-inner">
+        <span class="kicker" style="display:inline-flex;">Error 404</span>
+        <p class="error-num" aria-hidden="true">404</p>
+        <h1 id="not-found-title">This Page Took a Wrong Turn.</h1>
+        <p style="margin:0 auto var(--space-6);max-width:480px;font:400 17px/1.5 var(--font-body);color:var(--text-body);text-wrap:pretty;">It looks like this path does not lead to one of our games. Let's get you back to somewhere fun.</p>
+        <a href="/" class="btn btn-friends">Back to Home</a>
+      </section>
+    </main>
+  </div><!-- /page-404 -->
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="site-footer" role="contentinfo" data-accent="friends">
+    <div class="footer-inner">
+      <div class="footer-left">
+        <div class="footer-social-group">
+          <p>Follow us on</p>
+          <nav class="social-links" id="footer-socials" aria-label="Social media"></nav>
+        </div>
+        <nav class="footer-nav" id="footer-nav" aria-label="Footer navigation"></nav>
+        <div class="footer-address">
+          <address>SN406, Fortune Spaces,<br>TC No: 3918/15, Pattom Palace,<br>Thiruvananthapuram – 695004, Kerala</address>
+          <p>
+            <a href="mailto:studio@codingmantisgames.com">studio@codingmantisgames.com</a><br>
+            <a href="tel:+919061279095">+91 9061279095</a>
+          </p>
+        </div>
+      </div>
+      <div class="footer-right">
+        <img src="/assets/company-logo/Logo_Vertical_White.svg" alt="Coding Mantis Games">
+        <p class="footer-copy">
+          © 2026 Coding Mantis Games<br>
+          <span style="color:var(--accent);">Coding Mantis Games (OPC) Private Limited</span>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+</div><!-- /page-frame -->
+
+<script src="/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Primary SEO -->
+  <title>Gallery | Coding Mantis Games</title>
+  <meta name="description" content="Photos from the expos, showcases and meetups where Coding Mantis Games has shown Wheel You Drive?, including IGDC 2026 in the Indie 60 zone.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://codingmantisgames.com/gallery/">
+  <meta name="author" content="Coding Mantis Games">
+  <meta name="theme-color" content="#2a2a2a">
+
+  <!-- Open Graph (Facebook, LinkedIn, Discord, WhatsApp) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Coding Mantis Games">
+  <meta property="og:title" content="Gallery | Coding Mantis Games">
+  <meta property="og:description" content="Photos from the expos, showcases and meetups where Coding Mantis Games has shown Wheel You Drive?, including IGDC 2026 in the Indie 60 zone.">
+  <meta property="og:url" content="https://codingmantisgames.com/gallery/">
+  <meta property="og:image" content="https://codingmantisgames.com/assets/og-image.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Wheel You Drive? key art: an RC car in front of the game logo">
+  <meta property="og:locale" content="en_IN">
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Gallery | Coding Mantis Games">
+  <meta name="twitter:description" content="Photos from the expos, showcases and meetups where Coding Mantis Games has shown Wheel You Drive?, including IGDC 2026 in the Indie 60 zone.">
+  <meta name="twitter:image" content="https://codingmantisgames.com/assets/og-image.jpg">
+  <meta name="twitter:image:alt" content="Wheel You Drive? key art: an RC car in front of the game logo">
+
+  <!-- Icons -->
+  <link rel="icon" href="/assets/company-logo/Logo_Symbol_Black.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="/css/style.css">
+
+  <!-- Structured data (Google rich results) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://codingmantisgames.com/" },
+          { "@type": "ListItem", "position": 2, "name": "Gallery", "item": "https://codingmantisgames.com/gallery/" }
+      ]
+    }
+    ]
+  }
+  </script>
+</head>
+<body data-page="gallery">
+
+<!-- ============================================================
+     MOBILE MENU (off-canvas)
+     ============================================================ -->
+<nav id="mobile-menu" class="mobile-menu" aria-label="Mobile navigation">
+  <button id="mobile-close" class="nav-btn" style="margin-bottom: var(--space-5);" aria-label="Close menu">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+      <path d="M5 5l14 14M19 5L5 19"/>
+    </svg>
+  </button>
+  <div id="mobile-nav"></div>
+  <div class="mobile-social" style="margin-top: var(--space-7);">
+    <p style="margin:0 0 12px; font: 800 var(--text-body-sm)/1 var(--font-heading); color: var(--mantis-paper);">Follow us on</p>
+    <nav class="social-links" id="mobile-socials" aria-label="Social media"></nav>
+  </div>
+</nav>
+
+<!-- ============================================================
+     PAGE FRAME
+     ============================================================ -->
+<div class="page-frame">
+
+  <!-- ============================================================
+       HEADER
+       ============================================================ -->
+  <header class="site-header transparent" role="banner">
+    <a href="/" class="header-logo" aria-label="Coding Mantis Games home" id="logo-link">
+      <img src="/assets/company-logo/Logo_Horizontal_Black.svg" alt="Coding Mantis Games" class="logo-ink">
+      <img src="/assets/company-logo/Logo_Horizontal_White.svg" alt="" aria-hidden="true" class="logo-paper">
+    </a>
+
+    <nav class="header-nav-primary" aria-label="Primary navigation">
+      <button id="btn-games-menu" class="nav-btn" type="button" aria-expanded="false" aria-haspopup="true">
+        Games <span class="nav-caret" aria-hidden="true"></span>
+      </button>
+    </nav>
+
+    <nav class="header-nav-secondary" aria-label="Secondary navigation">
+      <button id="btn-site-menu" class="nav-btn" type="button" aria-expanded="false" aria-haspopup="true">
+        Menu <span class="nav-caret" aria-hidden="true"></span>
+      </button>
+      <a href="/contact/" class="nav-link">Contact</a>
+    </nav>
+
+    <!-- Mobile hamburger -->
+    <button id="hamburger" class="hamburger" type="button" aria-label="Open menu" style="color: inherit;">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- GAMES MEGA MENU -->
+  <div id="mega-menu-games" class="mega-menu mega-menu-games" aria-label="Games menu">
+    <div class="inner">
+      <div id="games-menu-grid" style="display: contents;"></div>
+    </div>
+  </div>
+
+  <!-- SITE MEGA MENU -->
+  <div id="mega-menu-site" class="mega-menu mega-menu-site" aria-label="Site menu" data-accent="friends">
+    <div class="inner">
+      <div class="menu-divider" aria-hidden="true"></div>
+      <div class="menu-columns" id="menu-cols"></div>
+      <div class="menu-socials">
+        <nav class="social-links" id="menu-socials" aria-label="Social media"></nav>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       GALLERY PAGE
+       ============================================================ -->
+  <div id="page-gallery" class="page visible">
+    <main data-accent="friends">
+      <section class="gallery-hero">
+        <div class="reveal">
+          <span class="kicker" style="display:inline-flex;">Out and about</span>
+          <h1 class="gallery-title">Gallery</h1>
+          <p class="gallery-lead">Expos, showcases, playtests and meetups. Here's where we've been, the people we've met, and everyone who grabbed a controller and gave our games a go.</p>
+        </div>
+      </section>
+      <section class="gallery-section">
+        <div id="gallery-filter-bar" class="gallery-filter-bar"></div>
+        <div id="gallery-grid" class="gallery-grid"></div>
+      </section>
+      <section class="gallery-cta reveal">
+        <h2 class="gallery-cta-title">Running an event?</h2>
+        <p class="gallery-cta-lead">We love bringing our games to showcases, festivals and meetups. Get in touch if you'd like us there.</p>
+        <a href="/contact/" class="btn btn-friends gallery-cta-btn">Get in touch</a>
+      </section>
+    </main>
+  </div><!-- /page-gallery -->
+
+  <!-- Gallery Lightbox -->
+  <div id="gallery-lightbox" class="gallery-lightbox hidden" role="dialog" aria-modal="true" aria-label="Photo viewer">
+    <span id="lightbox-counter" class="lightbox-counter"></span>
+    <button id="lightbox-close-gallery" class="lightbox-close-gallery" aria-label="Close">&#x2715;</button>
+    <div class="lightbox-img-wrap">
+      <img id="lightbox-img" src="" alt="" draggable="false">
+    </div>
+    <button id="lightbox-prev-gallery" class="lightbox-prev-gallery" aria-label="Previous photo">&#8249;</button>
+    <button id="lightbox-next-gallery" class="lightbox-next-gallery" aria-label="Next photo">&#8250;</button>
+    <div class="lightbox-caption">
+      <span id="lightbox-tag" class="lightbox-caption-tag"></span>
+      <span id="lightbox-text" class="lightbox-caption-text"></span>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="site-footer" role="contentinfo" data-accent="friends">
+    <div class="footer-inner">
+      <div class="footer-left">
+        <div class="footer-social-group">
+          <p>Follow us on</p>
+          <nav class="social-links" id="footer-socials" aria-label="Social media"></nav>
+        </div>
+        <nav class="footer-nav" id="footer-nav" aria-label="Footer navigation"></nav>
+        <div class="footer-address">
+          <address>SN406, Fortune Spaces,<br>TC No: 3918/15, Pattom Palace,<br>Thiruvananthapuram – 695004, Kerala</address>
+          <p>
+            <a href="mailto:studio@codingmantisgames.com">studio@codingmantisgames.com</a><br>
+            <a href="tel:+919061279095">+91 9061279095</a>
+          </p>
+        </div>
+      </div>
+      <div class="footer-right">
+        <img src="/assets/company-logo/Logo_Vertical_White.svg" alt="Coding Mantis Games">
+        <p class="footer-copy">
+          © 2026 Coding Mantis Games<br>
+          <span style="color:var(--accent);">Coding Mantis Games (OPC) Private Limited</span>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+</div><!-- /page-frame -->
+
+<script src="/js/main.js"></script>
+</body>
+</html>

@@ -343,6 +343,7 @@ button { font-family: var(--font-heading); }
 .mega-menu-games .inner {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
   gap: var(--space-5);
   max-width: var(--width-page);
   margin: 0 auto;
@@ -457,14 +458,14 @@ button { font-family: var(--font-heading); }
 /* Coming soon card */
 .coming-soon-card {
   display: flex;
-  min-height: 315px;
+  aspect-ratio: 16 / 9;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   gap: var(--space-3);
-  padding: var(--space-7);
+  padding: var(--space-5);
   border: 1px solid var(--glass-border);
-  border-radius: var(--radius-md);
+  border-radius: var(--radius-lg);
   background: var(--glass-fill);
   color: var(--mantis-paper);
   text-align: center;
@@ -954,10 +955,11 @@ button { font-family: var(--font-heading); }
 .game-hero {
   position: relative;
   overflow: hidden;
+  display: flex;
   width: 100%;
-  aspect-ratio: 2560 / 1080;
+  /* Same shape as the 2560x1080 key art, but grows if the text needs more room */
+  min-height: max(45vh, 42.1875vw);
   background: var(--mantis-900);
-  min-height: 45vh;
 }
 
 .game-hero img.hero-art {
@@ -978,8 +980,8 @@ button { font-family: var(--font-heading); }
 }
 
 .game-hero .hero-overlay {
-  position: absolute;
-  inset: 0;
+  position: relative;
+  flex: 1;
   display: flex;
   align-items: flex-end;
   padding: calc(var(--header-height) + 2vw) max(8vw, 26px) clamp(24px, 4vw, 78px);
@@ -2127,6 +2129,11 @@ button { font-family: var(--font-heading); }
   animation: heroPulse 8s ease-in-out infinite;
 }
 
+/* Hide the diagonal hero stripe on small/medium screens, where it runs through the title */
+@media (max-width: 1200px) {
+  .hero-decor-stripe { display: none; }
+}
+
 .reveal {
   opacity: 0;
   transform: translateY(24px);
@@ -2249,10 +2256,12 @@ button { font-family: var(--font-heading); }
 }
 .team-grid {
   display: grid;
-  grid-template-columns: repeat(3, 280px);
+  /* As many 240–280px columns as fit, max 3 per row */
+  grid-template-columns: repeat(auto-fit, minmax(240px, 280px));
   justify-content: center;
   gap: 16px;
-  margin-top: var(--space-8);
+  max-width: calc(3 * 280px + 2 * 16px);
+  margin: var(--space-8) auto 0;
 }
 .team-card {
   position: relative;
@@ -2619,7 +2628,10 @@ button { font-family: var(--font-heading); }
 
   .careers-band h2 { white-space: normal; }
 
-  .game-hero { aspect-ratio: 16/9; min-height: 60vw; }
+  .game-hero { min-height: max(60vw, 420px); }
+  .game-hero .hero-scrim {
+    background-image: linear-gradient(to top, rgba(20,20,20,0.92) 0%, rgba(20,20,20,0.6) 55%, rgba(20,20,20,0.35) 100%);
+  }
 
   .presskit-details { grid-template-columns: 1fr; }
 

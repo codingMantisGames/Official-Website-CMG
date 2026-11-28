@@ -3,51 +3,58 @@
 
   <url>
     <loc>https://codingmantisgames.com/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
 
   <url>
-    <loc>https://codingmantisgames.com/#game</loc>
-    <lastmod>2026-11-06</lastmod>
+    <loc>https://codingmantisgames.com/wheel-you-drive/</loc>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <url>
-    <loc>https://codingmantisgames.com/#press</loc>
-    <lastmod>2026-11-06</lastmod>
+    <loc>https://codingmantisgames.com/press-kit/</loc>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://codingmantisgames.com/#gamekit</loc>
-    <lastmod>2026-11-06</lastmod>
+    <loc>https://codingmantisgames.com/press-kit/wheel-you-drive/</loc>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://codingmantisgames.com/#careers</loc>
-    <lastmod>2026-11-06</lastmod>
+    <loc>https://codingmantisgames.com/gallery/</loc>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://codingmantisgames.com/#contact</loc>
-    <lastmod>2026-11-06</lastmod>
+    <loc>https://codingmantisgames.com/careers/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://codingmantisgames.com/contact/</loc>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <url>
-    <loc>https://codingmantisgames.com/#gallery</loc>
-    <lastmod>2026-11-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <loc>https://codingmantisgames.com/privacy-policy/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
   </url>
 
 </urlset>
