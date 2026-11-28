@@ -18,7 +18,7 @@
       href: '/wheel-you-drive/',
       links: [
         { label: 'Game Page', url: '/wheel-you-drive/' },
-        { label: 'Wishlist', url: 'https://store.steampowered.com/app/5245830/Wheel_You_Drive/' }
+        { label: 'Wishlist', url: 'https://store.steampowered.com/app/5245830?utm_source=cmgwebsite' }
       ]
     }
   ];
