@@ -345,10 +345,16 @@ button { font-family: var(--font-heading); }
   grid-template-columns: repeat(2, minmax(0, 1fr));
   align-items: start;
   gap: var(--space-5);
-  max-width: var(--width-page);
+  max-width: 1200px;
   margin: 0 auto;
-  min-height: 550px;
-  padding: 140px var(--space-9) 50px;
+  padding: 120px var(--space-9) 40px;
+}
+
+/* Compact cards in the Games dropdown: fixed height, artwork fills it */
+.mega-menu-games .game-card,
+.mega-menu-games .coming-soon-card {
+  aspect-ratio: auto;
+  height: clamp(170px, 15vw, 250px);
 }
 
 .mega-menu-site .inner {
